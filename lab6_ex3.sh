@@ -28,3 +28,4 @@ do
 
     verifica $nume $ip 8.8.8.8
 done
+echo "Modificat de Studentul A (Craciun Andreea)"
